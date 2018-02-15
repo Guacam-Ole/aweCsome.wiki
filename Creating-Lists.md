@@ -5,7 +5,8 @@ To create a table you have to create any entity (class) and simply tell AweCsome
 Simply call AweCsomeTable.CreateTable() with the Type of your entity. 
 
 _Example_
-You have an entity called _Car_:
+
+You have an entity called `Car`:
 ```C#
 public class Car() {`
   public enum Colors {Green, Blue, Yellow, Other}
@@ -19,7 +20,8 @@ Now you simply create a List from your entity by calling:
 new AweCsomeTable().CreateTable(typeof(Car));
 ```
 
-You will see a newly created CustomList with the Name "Car" with the following fields:
+You will see a newly created CustomList with the Name "`Car`" with the following fields:
+
  | Field          | Type                                   |
  | -------------- | ---------------------------------------|
  | Manufacturer   | Text                                   |
