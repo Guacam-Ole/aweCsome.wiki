@@ -15,4 +15,13 @@ public class Car() {`
 }
 ```
 Now you simply create a List from your entity by calling:
-`new AweCsomeTable().CreateTable(typeof(Car));`
+```C#
+new AweCsomeTable().CreateTable(typeof(Car));
+```
+
+You will see a newly created CustomList with the Name "Car" with the following fields:
+| Field        |Type
+|--------------|--------------------
+|Manufacturer  |Text
+|Seats         |Number
+|Color         |Choice (Green,Blue,Yellow,Other)
