@@ -20,8 +20,8 @@ new AweCsomeTable().CreateTable(typeof(Car));
 ```
 
 You will see a newly created CustomList with the Name "Car" with the following fields:
- | Field        |Type                                   |
- |--------------|---------------------------------------|
- |Manufacturer  |Text                                   |
- |Seats         |Number                                 |
- |Color         |Choice (Green,Blue,Yellow,Other)       |
+ | Field          | Type                                   |
+ | -------------- | ---------------------------------------|
+ | Manufacturer   | Text                                   |
+ | Seats          | Number                                 |
+ | Color          | Choice (Green,Blue,Yellow,Other)       |
