@@ -1,0 +1,16 @@
+# Introduction
+To create a table you have to create any entity (class) and simply tell AweCsome to create a list from it. AweCsome detects the correct SharePoint FieldType by the Propertytypes within that entity. If this detection isn't the way you want to, you can hint AweCsome about the Properties.
+
+## Create a simple list
+Simply call AweCsomeTable.CreateTable() with the Type of your entity. 
+
+_Example_
+You have an entity called _Car_:
+`public class Car() {`
+  `enum Colors {Green, Blue, Yellow, Other}`
+  `public string Manufacturer {get;set;}`
+  `public int Seats {get;set;}`
+  `public Colors Color {get;set;}`
+`}`
+Now you simply create a List from your entity by calling:
+`new AweCsomeTable().CreateTable(typeof(Car));`
