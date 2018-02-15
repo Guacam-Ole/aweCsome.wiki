@@ -27,3 +27,5 @@ You will see a newly created CustomList with the Name "`Car`" with the following
  | Manufacturer   | Text                                   |
  | Seats          | Number                                 |
  | Color          | Choice (Green,Blue,Yellow,Other)       |
+
+Yes. [Simple as that](https://www.youtube.com/watch?v=0p_1QSUsbsM) :) 
