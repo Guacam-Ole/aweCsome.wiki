@@ -64,4 +64,21 @@ Example: `[ListTemplateType(ListTemplateType.Survey)]`
 
 Example: `[DocumentTemplateType("OneNote")]`
 
+### QuickLaunch
+`[QuickLaunch(bool showinQuickLaunch)` changes the quicklaunch-visibility
 
+Example: `[QuickLaunch(true)]`
+
+`[QuickLaunch(QuickLaunchOptions quickLaunchOption)` changes the quicklaunch-visibility
+
+Example: `[QuickLaunch(QuickLaunchOptions.On)]`
+
+### TemplateFeatureId
+`[TemplateFeatureId(Guid featureId)` changes the FeatureId
+
+Example: `[TemplateFeatureId(Guid.NewId(myFeatureIdString))]`
+
+### Url
+`[Url(string url)` changes the Url
+
+Example: `[Url("mysite\vehicle")]`
