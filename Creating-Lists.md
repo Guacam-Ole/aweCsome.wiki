@@ -42,20 +42,26 @@ public class Car {
 The following Attributes are Recognized:
 ### InternalName
 `[InternalName(string listname)]`changes the list name
+
 Example: `[InternalName("Vehicle")]`
 
 ### Description
 `[Description(string description)]` changes the description
+
 Example: `[Description("Everything that moves")]`
 
 ### ListTemplateType
 `[ListTemplateType(int templateTypeId)` changes the templateType 
+
 Example: `[ListTemplateType("102")]`
+
 `[ListTemplateType(ListTemplateType templateType)` changes the templateType 
+
 Example: `[ListTemplateType(ListTemplateType.Survey)]`
 
 ### DocumentTemplateType
 `[DocumentTemplateType(DocumentTemplateType templateType)` changes the documenttemplateType 
+
 Example: `[DocumentTemplateType("OneNote")]`
 
 
