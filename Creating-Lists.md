@@ -75,6 +75,6 @@ _Examples_: `[QuickLaunch(true)]`,`[QuickLaunch(QuickLaunchOptions.On)]`
 _Example_: `[TemplateFeatureId(Guid.NewId(myFeatureIdString))]`
 
 ### Url
-`[Url(string url)` changes the Url
+`[Url(string url)]` changes the Url
 
 _Example_: `[Url("mysite\vehicle")]`
