@@ -55,7 +55,7 @@ Example: `[Description("Everything that moves")]`
 
 `[ListTemplateType(ListTemplateType templateType)` changes the templateType 
 
-Examples: `[ListTemplateType("102")]` `[ListTemplateType(ListTemplateType.Survey)]`
+Examples: `[ListTemplateType("102")]`,`[ListTemplateType(ListTemplateType.Survey)]`
 
 ### DocumentTemplateType
 `[DocumentTemplateType(DocumentTemplateType templateType)` changes the documenttemplateType 
