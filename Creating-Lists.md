@@ -29,3 +29,23 @@ You will see a newly created CustomList with the Name "`Car`" with the following
  | Color          | Choice (Green,Blue,Yellow,Other)       |
 
 Yes. [Simple as that](https://www.youtube.com/watch?v=0p_1QSUsbsM) :) 
+
+## List-Attributes
+AweCsome uses the classname of your entity to detect the listname to be used on creation. It also creates a `CustomList` by default. You can change this behavior (and other properties) by using attributes:
+```C#
+[InternalName("Vehicle")]
+public class Car {
+...
+}
+```
+
+The following Attributes are Recognized:
+  |  Attribute        | Type               | Parameters       | Explanation                                | Example
+  | ----------------- | ------------------ | ---------------- | ------------------------------------------ | -----------------------
+  | InternalName      | string             | listname         | Changes the internal name of the list      | [InternalName("vehicle")]
+  | Description       | string             | description      | Sets the description from the list         | [Description("awesome list")]
+  | ListTemplateType  | int                | templateTypeId   | Sets the templateType                      | [ListTemplateType(102)]
+  |                   | ListTemplateType   | templateType     | Sets the templateType                      | [ListTemplateType(ListTemplateType.Survey)]
+
+
+
