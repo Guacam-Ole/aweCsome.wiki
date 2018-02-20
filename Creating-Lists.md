@@ -43,38 +43,38 @@ The following Attributes are Recognized:
 ### InternalName
 `[InternalName(string listname)]`changes the list name
 
-Example: `[InternalName("Vehicle")]`
+_Example_: `[InternalName("Vehicle")]`
 
 ### Description
 `[Description(string description)]` changes the description
 
-Example: `[Description("Everything that moves")]`
+_Example_: `[Description("Everything that moves")]`
 
 ### ListTemplateType
 `[ListTemplateType(int templateTypeId)` changes the templateType 
 
 `[ListTemplateType(ListTemplateType templateType)` changes the templateType 
 
-Examples: `[ListTemplateType("102")]`,`[ListTemplateType(ListTemplateType.Survey)]`
+_Examples_: `[ListTemplateType("102")]`,`[ListTemplateType(ListTemplateType.Survey)]`
 
 ### DocumentTemplateType
 `[DocumentTemplateType(DocumentTemplateType templateType)` changes the documenttemplateType 
 
-Example: `[DocumentTemplateType("OneNote")]`
+_Example_: `[DocumentTemplateType("OneNote")]`
 
 ### QuickLaunch
 `[QuickLaunch(bool showinQuickLaunch)` changes the quicklaunch-visibility
 
 `[QuickLaunch(QuickLaunchOptions quickLaunchOption)` changes the quicklaunch-visibility
 
-Examples: `[QuickLaunch(true)]`,`[QuickLaunch(QuickLaunchOptions.On)]`
+_Examples_: `[QuickLaunch(true)]`,`[QuickLaunch(QuickLaunchOptions.On)]`
 
 ### TemplateFeatureId
 `[TemplateFeatureId(Guid featureId)` changes the FeatureId
 
-Example: `[TemplateFeatureId(Guid.NewId(myFeatureIdString))]`
+_Example_: `[TemplateFeatureId(Guid.NewId(myFeatureIdString))]`
 
 ### Url
 `[Url(string url)` changes the Url
 
-Example: `[Url("mysite\vehicle")]`
+_Example_: `[Url("mysite\vehicle")]`
