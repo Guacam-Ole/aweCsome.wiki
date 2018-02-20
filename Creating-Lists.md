@@ -53,11 +53,9 @@ Example: `[Description("Everything that moves")]`
 ### ListTemplateType
 `[ListTemplateType(int templateTypeId)` changes the templateType 
 
-Example: `[ListTemplateType("102")]`
-
 `[ListTemplateType(ListTemplateType templateType)` changes the templateType 
 
-Example: `[ListTemplateType(ListTemplateType.Survey)]`
+Examples: `[ListTemplateType("102")]` `[ListTemplateType(ListTemplateType.Survey)]`
 
 ### DocumentTemplateType
 `[DocumentTemplateType(DocumentTemplateType templateType)` changes the documenttemplateType 
@@ -67,11 +65,9 @@ Example: `[DocumentTemplateType("OneNote")]`
 ### QuickLaunch
 `[QuickLaunch(bool showinQuickLaunch)` changes the quicklaunch-visibility
 
-Example: `[QuickLaunch(true)]`
-
 `[QuickLaunch(QuickLaunchOptions quickLaunchOption)` changes the quicklaunch-visibility
 
-Example: `[QuickLaunch(QuickLaunchOptions.On)]`
+Examples: `[QuickLaunch(true)]`,`[QuickLaunch(QuickLaunchOptions.On)]`
 
 ### TemplateFeatureId
 `[TemplateFeatureId(Guid featureId)` changes the FeatureId
