@@ -8,7 +8,7 @@ _Example_
 
 You have an entity called `Car`:
 ```C#
-public class Car() {`
+public class Car {`
   public enum Colors {Green, Blue, Yellow, Other}
   public string Manufacturer {get;set;}
   public int Seats {get;set;}
