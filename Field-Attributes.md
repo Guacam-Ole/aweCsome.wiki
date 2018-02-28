@@ -8,6 +8,8 @@ public class Car {
 ...
 }
 ```
+
+# Appearance-Attributes
 The following _optional_ Attributes are recognized:
 ## InternalName
 `[InternalName(string internalName)]`changes the internal name
@@ -27,13 +29,13 @@ _Example_: `[Description("How many passengers fit into this vehicle")]`
 ## AddToDefaultView
 `[AddToDefaultView]` if set, this field is added to the default view. No Parameters
 
-## Type-Fields
+# Type-Fields
 Type-Fields define which fieldtype to create. If none of this is present, the fieldtype will be chosen by the property type. (e.g. string=Text, enum=Choice)
 
-### Boolean
+## Boolean
 `[Boolean(DefaultValue=false)]` Defines this as a boolean field. DefaultValue can define the default behavior.
 
-### Choice
+## Choice
 `[Choice]` Defines this as a choice field. Can have additional properties:
 `[Choice(Choices=new string[] {"one", "two", "three"})]` Defines the available choices. Not required on Enum-Fields
 
@@ -43,7 +45,7 @@ Type-Fields define which fieldtype to create. If none of this is present, the fi
 
 `[Choice(DefaultValue="one")]` Sets the default value
 
-### Currency
+## Currency
 `[Currency]` defines this as a currency field. Can have additional properties:
 
 `[Currency(Min=0)]` Sets the minimum value
@@ -54,7 +56,7 @@ Type-Fields define which fieldtype to create. If none of this is present, the fi
 
 `[Currency(CurrencyLocaleId=34)]` Sets the currencyLocaleId
 
-### DateTime
+## DateTime
 `[DateTime]` defines a date field. Can have additional properties:
 
 `[DateTime(DateTimeFormat=DateTimeFormat.DateOnly)]` Sets the DateTime-Format. Can be `DateTime` or `DateOnly`
@@ -63,5 +65,8 @@ Type-Fields define which fieldtype to create. If none of this is present, the fi
 
 `[DateTime(DateTimeFriendlyFormatType=DateTimeFriendlyFormatType.Relative)] Sets the friendly (human-readable) time-format
 
+## Lookup, LookupId
+See the lookup-Document for these Attributes
 
+## 
 
