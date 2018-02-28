@@ -31,6 +31,6 @@ You will see a newly created CustomList with the Name "`Car`" with the following
 Yes. [Simple as that](https://www.youtube.com/watch?v=0p_1QSUsbsM) :) 
 
 # Creation-Attributes
-You can fine-tune the appearance of lists and fields by (List-Attributes) and Field-Attributes
+You can fine-tune the appearance of lists and fields by [List-Attributes](List-Attributes) and [Field-Attributes](Field-Attributes)
 
 
