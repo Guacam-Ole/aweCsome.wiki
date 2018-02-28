@@ -30,7 +30,7 @@ You will see a newly created CustomList with the Name "`Car`" with the following
 
 Yes. [Simple as that](https://www.youtube.com/watch?v=0p_1QSUsbsM) :) 
 
-# List-Attributes
+# Optional List-Attributes
 AweCsome uses the classname of your entity to detect the listname to be used on creation. It also creates a `CustomList` by default. You can change this behavior (and other properties) by using attributes:
 ```C#
 [InternalName("Vehicle")]
@@ -79,7 +79,7 @@ _Example_: `[TemplateFeatureId(Guid.NewId(myFeatureIdString))]`
 
 _Example_: `[Url("mysite\vehicle")]`
 
-# Field-Attributes
+# Optional Field-Attributes
 Not only the lists can have multiple Attributes to change their behaviour, the Fields can have them, too. 
 The usage is still the same:
 ```C#
@@ -115,8 +115,7 @@ Type-Fields define which fieldtype to create. If none of this is present, the fi
 `[Boolean(DefaultValue=false)]` Defines this as a boolean field. DefaultValue can define the default behavior.
 
 ### Choice
-`[Choice]` Defines this as a choice field. Can have additional Properties:
-
+`[Choice]` Defines this as a choice field. Can have additional properties:
 `[Choice(Choices=new string[] {"one", "two", "three"})]` Defines the available choices. Not required on Enum-Fields
 
 `[Choice(DisplayChoices=DisplayChoiceTypes.DropDown)]` Defines the visual appearance. Allowed values are `DropDown`, `RadioButtons`and `CheckBoxes` (for Multi-Choice-Fields)
@@ -126,4 +125,26 @@ Type-Fields define which fieldtype to create. If none of this is present, the fi
 `[Choice(DefaultValue="one")]` Sets the default value
 
 ### Currency
+`[Currency]` defines this as a currency field. Can have additional properties:
+
+`[Currency(Min=0)]` Sets the minimum value
+
+`[Currency(Max=100)]` Sets the maximum value
+
+`[Currency(NumberOfDecimalPlaces=0)]` Sets the number of decimal places
+
+`[Currency(CurrencyLocaleId=34)]` Sets the currencyLocaleId
+
+### DateTime
+`[DateTime]` defines a date field. Can have additional properties:
+
+`[DateTime(DateTimeFormat=DateTimeFormat.DateOnly)]` Sets the DateTime-Format. Can be `DateTime` or `DateOnly`
+
+`[DateTime(DefaultValue="2013-03-03")] Sets the default value
+
+`[DateTime(DateTimeFriendlyFormatType=DateTimeFriendlyFormatType.Relative)] Sets the friendly (human-readable) time-format
+
+
+
+
 
