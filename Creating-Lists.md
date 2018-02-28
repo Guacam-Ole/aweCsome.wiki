@@ -58,7 +58,7 @@ If no Attribute is given, AweCsome automatically converts using the following ru
 
 | C# - Type     | SharePoint-FieldType |
 |---------------|----------------------|
-| Byte          | Number               |
+| byte          | Number               |
 | int           | Number               |
 | decimal       | Number               |
 | double        | Number               |
@@ -67,3 +67,5 @@ If no Attribute is given, AweCsome automatically converts using the following ru
 | string        | Text                 |
 | DateTime      | DateTime             |
 | others        | Invalid (error)      |
+
+**Note:** While int includes all signed and unsigned int values (16,32 and 64 bits) you have to make sure to set Min and/or Max-values if the C#-Type has a smaller range than the SharePoint-Type to avoid errors. (e.g. set `Min` to 0 in unsigned integers) using the `Number`-Attribute
