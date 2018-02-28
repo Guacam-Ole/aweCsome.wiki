@@ -13,6 +13,6 @@ var spContext = SharePointContextProvider.Current.GetSharePointContext(HttpConte
 var clientContext= spContext.CreateUserClientContextForSPHost();
 IAweCsomeTable awesomeTable = new AweCsomeTable() { ClientContext = clientContext };
 ```
-
+Now you are ready to go to call any function within `aweCsomeTable`
 
 
