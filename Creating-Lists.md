@@ -39,7 +39,7 @@ public class Car {
 }
 ```
 
-The following Attributes are Recognized:
+The following Attributes are being recognized:
 ### InternalName
 `[InternalName(string listname)]`changes the list name
 
@@ -89,3 +89,30 @@ public class Car {
 ...
 }
 ```
+The following _optional_ Attributes are recognized:
+### InternalName
+`[InternalName(string internalName)]`changes the internal name
+
+_Example_: `[InternalName("PassengerSeats")]`
+
+### DisplayName
+`[DisplayName(string displayName)]`changes the displayname
+
+_Example_: `[DisplayName("Passenger Seats")]`
+
+### Description
+`[Description(string description)]` changes the description
+
+_Example_: `[Description("How many passengers fit into this vehicle")]`
+
+### AddToDefaultView
+`[AddToDefaultView]` if set, this field is added to the default view. No Parameters
+
+### Boolean
+`[Boolean(DefaultValue=false)]` Defines this as a boolean field. DefaultValue can define the default behavior.
+
+### Choice
+`[Choice]` Defines this as a choice field. Can have additional Properties:
+`[Choice(Choices=new string[] {"one", "two", "three"})]` Defines the available choices. Not required on Enum-Fields
+`[Choice(DisplayChoices=DisplayChoiceTypes.DropDown)] Defines the available choices. Not required on Enum-Fields
+
