@@ -37,3 +37,19 @@ You can fine-tune the appearance of lists and fields by [List-Attributes](List-A
 Working with LookUps can be done in different ways (with or without attributes). See the [Lookup-Fields](Lookup-Fields) Documents to get the details
 
 
+# Multiple-Selection
+If a field may contain multiple Values is not defined by attributes but always by the property. If the type is an array type, the field allows multiple-Values. If it is not, it isn't
+
+_Example:_
+```C#
+[LookupId]
+public int ManufacturerId{ get;set;}
+```
+creates s single lookup-field.
+
+```C#
+[LookupId]
+public int[] ManufacturerId{ get;set;}
+```
+creates a multi lookup-field
+
