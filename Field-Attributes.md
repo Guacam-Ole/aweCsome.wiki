@@ -31,6 +31,7 @@ _Example_: `[Description("How many passengers fit into this vehicle")]`
 
 ## Required
 `[Required]` sets this field to be required
+
 `[Required(false)]` sets this field to be NOT required
 
 ## Unique
@@ -45,6 +46,7 @@ Fieldtype-Attributes define which fieldtype to create. If none of this is presen
 
 ## Choice
 `[Choice]` Defines this as a choice field. Can have additional properties:
+
 `[Choice(Choices=new string[] {"one", "two", "three"})]` Defines the available choices. Not required on Enum-Fields
 
 `[Choice(DisplayChoices=DisplayChoiceTypes.DropDown)]` Defines the visual appearance. Allowed values are `DropDown`, `RadioButtons`and `CheckBoxes` (for Multi-Choice-Fields)
