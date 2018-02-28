@@ -11,8 +11,8 @@ Now simply set the ClientContext-Property of the AweCsome-Class you want to use 
 ```C# 
 var spContext = SharePointContextProvider.Current.GetSharePointContext(HttpContext.Current);
 var clientContext= spContext.CreateUserClientContextForSPHost();
-IAweCsomeTable awesomeTable = new AweCsomeTable() { ClientContext = clientContext };
+IAweCsomeTable awecsomeTable = new AweCsomeTable() { ClientContext = clientContext };
 ```
-Now you are ready to go to call any function within `aweCsomeTable`
+Now you are ready to go to call any function within `awecsomeTable`
 
 
