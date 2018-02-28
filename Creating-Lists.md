@@ -78,3 +78,14 @@ _Example_: `[TemplateFeatureId(Guid.NewId(myFeatureIdString))]`
 `[Url(string url)]` changes the Url
 
 _Example_: `[Url("mysite\vehicle")]`
+
+## Field-Attributes
+Not only the lists can have multiple Attributes to change their behaviour, the Fields can have them, too. 
+The usage is still the same:
+```C#
+public class Car {
+  [DisplayName("Passenger Seats")]
+  public int Seats {get;set;}  
+...
+}
+```
