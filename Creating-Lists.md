@@ -38,7 +38,7 @@ Working with LookUps can be done in different ways (with or without attributes).
 
 
 # Multiple-Selection
-If a field may contain multiple Values is not defined by attributes but always by the property. If the type is an array type, the field allows multiple-Values. If it is not, it isn't
+Whether a field may contain multiple Values is never defined by attributes but always by the property. If the type is an array type, the field allows multiple-Values. If it is not, it isn't
 
 _Example:_
 ```C#
