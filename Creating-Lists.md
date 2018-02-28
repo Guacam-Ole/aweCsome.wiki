@@ -43,13 +43,13 @@ Whether a field may contain multiple Values is never defined by attributes but a
 _Example:_
 ```C#
 [LookupId]
-public int ManufacturerId{ get;set;}
+public int ManufacturerId {get;set;}
 ```
 creates s single lookup-field.
 
 ```C#
 [LookupId]
-public int[] ManufacturerId{ get;set;}
+public int[] ManufacturerId {get;set;}
 ```
 creates a multi lookup-field
 
