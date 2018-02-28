@@ -53,3 +53,17 @@ public int[] ManufacturerId {get;set;}
 ```
 creates a multi lookup-field
 
+# Default conversions
+If no Attribute is given, AweCsome automatically converts using the following rules:
+
+| C# - Type     | SharePoint-FieldType |
+|---------------|----------------------|
+| Byte          | Number               |
+| int           | Number               |
+| decimal       | Number               |
+| double        | Number               |
+| single        | Number               |
+| bool          | Boolean              |
+| string        | Text                 |
+| DateTime      | DateTime             |
+| others        | Invalid (error)      |
