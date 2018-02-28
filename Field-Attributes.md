@@ -8,9 +8,12 @@ public class Car {
 ...
 }
 ```
+# Basic Attributes
+The following Attributes change the general behavior:
 
-# Appearance-Attributes
-The following _optional_ Attributes are recognized:
+## AddToDefaultView
+`[AddToDefaultView]` if set, this field is added to the default view. No Parameters
+
 ## InternalName
 `[InternalName(string internalName)]`changes the internal name
 
@@ -26,11 +29,16 @@ _Example_: `[DisplayName("Passenger Seats")]`
 
 _Example_: `[Description("How many passengers fit into this vehicle")]`
 
-## AddToDefaultView
-`[AddToDefaultView]` if set, this field is added to the default view. No Parameters
+## Required
+`[Required]` sets this field to be required
+`[Required(false)]` sets this field to be NOT required
 
-# Type-Fields
-Type-Fields define which fieldtype to create. If none of this is present, the fieldtype will be chosen by the property type. (e.g. string=Text, enum=Choice)
+## Unique
+`[Unique]` enforces Unique-Values
+
+
+# Fieldtype-Attributes
+Fieldtype-Attributes define which fieldtype to create. If none of this is present, the fieldtype will be chosen by the property type. (e.g. string=Text, enum=Choice, int=number)
 
 ## Boolean
 `[Boolean(DefaultValue=false)]` Defines this as a boolean field. DefaultValue can define the default behavior.
@@ -68,5 +76,65 @@ Type-Fields define which fieldtype to create. If none of this is present, the fi
 ## Lookup, LookupId
 See the lookup-Document for these Attributes
 
-## 
+## ManagedMetadata
+`[ManagedMetadata]` defines a managed metadata ("Tag")-Field. Has the following properties:
+
+`[ManagedMetadata(TermSetId=Guid.NewId())]` **required** defines the GUID of the TermSet to be used
+
+`[ManagedMetadata(TermSetName="MagicalTermset"]` **required** defines the name of the TermSet to be used
+
+`[ManagedMetadata(AllowFillIn=true]` sets the "Allow Fill-In"-Property
+
+
+
+## Note
+`[Note]` defines a note (multiline-text)-field. Has the following optional properties:
+
+`[Note(NumberOfLinesForEditing=6]` Sets the number of lines to be displayed
+
+`[Note(AppendChangesToExistingText=true)]` Defines that new Content as appended to already existing values
+
+`[Note(AllowRichText=true)]` Set that richtext may be used
+
+## Number
+`[Number]` defines a number - field. Has the following optional properties:
+
+`[Number(Min=0)]` sets the minimum-value
+
+`[Number(Max=100)]` sets the maximum-value
+
+`[Number(NumberOfDecimalPlaces=0)]` sets the number of decimal places
+
+`[Number(DefaultValue=42)]` sets the default value
+
+`[Number(ShowAsPercentage=true)]` show as percentage
+
+## Text
+`[Text]` defines a single-line text-field. Can have the following properties:
+
+`[Text(MaxChars=255)]` sets the maximum number of characters
+
+`[Text(DefaultValue="dbddhkp")]` sets the default value
+
+## Url
+`[Url]` defines an url field. Can have the following property:
+
+`[Url(UrlFieldFormatType=UrlFieldFormatType.Hyperling)]` sets the formattype. Can be `Hyperlink` or `Image`
+
+## User
+`[User]` defines a person field. Can have the following properties:
+
+`[User(FieldUserSelectionMode=FieldUserSelectionMode.PeopleOnly)]` sets the SelectionMode. Can be `PeopleOnly` or `PeopleAndGroups`
+
+`[User(UserSelectionScope=34)]` sets the UserSelectionScope
+
+
+
+
+
+
+
+
+
+
 
