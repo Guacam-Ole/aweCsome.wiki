@@ -34,7 +34,7 @@ Yes. [Simple as that](https://www.youtube.com/watch?v=0p_1QSUsbsM) :)
 You can fine-tune the appearance of lists and fields by [List-Attributes](List-Attributes) and [Field-Attributes](Field-Attributes)
 
 # LookUps
-Working with LookUps can be done in different ways (with or without attributes). See the [Lookup-Fields](Lookup-Fields) Documents to get the details
+Working with LookUps can be done in different ways (with or without attributes). See the [Lookup-Fields](Lookups) Documents to get the details
 
 
 # Multiple-Selection
