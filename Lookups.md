@@ -43,10 +43,10 @@ When using the ```LookupId```-Attribute, only the Id of the lookup-field will be
 When using the ```Lookup```-Attribute, only the Title will be stored if the Property is a string type. In Complex types, ```Id``` and ```Title``` will be stored if the same properties exist in the target-Type.
 
 ## Saving values
-string Lookup can **not** be used to store data, because this value is not unique. But you can combine these with LookupIds. All other lookup-fields always only uses the numeric (Id-) value to insert or update data.
+string Lookup fields can **not** be used to store data, because this value is not unique. But you can combine these with LookupIds. All other lookup-fields always only uses the numeric (Id-) value to insert or update data.
 
-## Combining Lookup and LookupId
-If you use both, Lookup and LookupId of the same Lookupfield, you should disable creating, inserting and updating all but one field. Example:
+## Combining Lookups
+If you use more than one Lookup or LookupId of the same Lookupfield, you should disable creating, inserting and updating all but one field. Example:
 ```C#
 [LookupId(List="Car")]
 public int CarId {get;set;}
