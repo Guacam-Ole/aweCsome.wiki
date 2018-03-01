@@ -76,7 +76,7 @@ Fieldtype-Attributes define which fieldtype to create. If none of this is presen
 `[DateTime(DateTimeFriendlyFormatType=DateTimeFriendlyFormatType.Relative)] Sets the friendly (human-readable) time-format
 
 ## Lookup, LookupId
-See the lookup-Document for these Attributes
+See the [Lookup-Document](Lookup) for these Attributes
 
 ## ManagedMetadata
 `[ManagedMetadata]` defines a managed metadata ("Tag")-Field. Has the following properties:
