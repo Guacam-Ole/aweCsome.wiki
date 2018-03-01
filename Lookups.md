@@ -11,7 +11,7 @@ public Car[] CarsInProduction {get;set;}
 Will create a Lookup-Field called "CustomerCar" that has a Lookup to the List "Car". If the class Car has an InternalField-Attribute, this name will be used as Listname. The second example will create a MultiLookup called "CarsInProduction"
 
 ### KeyValuePairs
-If you provide a ```KeyValuePair<int,string>``` the field will be created as a LookupField with the PropertyName as FieldName and Lookup-Field. A Dictionary<int,string> does the same with a Multilookup.
+If you provide a ```KeyValuePair<int,string>``` the field will be created as a LookupField with the PropertyName as FieldName and Lookup-Field. A ```Dictionary<int,string>``` does the same with a Multilookup.
 ```C#
 public KeyValuePair<int,string> Car {get;set;}
 public Dictionary<int,string> Cars {get;set;}
@@ -31,7 +31,7 @@ If you use the LookupId-Attribute, the propertyname must end with "Id". The "Id"
 [Lookup(List="Car")]
 public string CustomerCar {get;set;}
 ```
-So in the example above this will create a LookupField "CustomerCar" as a lookup to the list "Car".
+In the example above this will create a LookupField "CustomerCar" as a lookup to the list "Car".
 
 ## Retrieving values
 On ```KeyValuePair<int,string>``` and ```Dictionary<int,string>``` Lookup-Fields will always store the ```Id``` of the LookupValue in the Key and the ```Title```-Field in the Value.
