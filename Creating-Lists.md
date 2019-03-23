@@ -17,7 +17,7 @@ public class Car {`
 ```
 Now you simply create a List from your entity by calling:
 ```C#
-new AweCsomeTable{ClientContext=clientContext}.CreateTable(typeof(Car));
+_aweCsomeTable.CreateTable<Car>);
 ```
 
 You will see a newly created CustomList with the Name "`Car`" with the following fields:
