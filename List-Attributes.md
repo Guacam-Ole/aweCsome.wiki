@@ -26,23 +26,29 @@ _Example_: `[Description("Everything that moves")]`
 _Examples_: `[ListTemplateType("102")]`,`[ListTemplateType(ListTemplateType.Survey)]`
 
 ## DocumentTemplateType
-`[DocumentTemplateType(DocumentTemplateType templateType)` changes the documenttemplateType 
+`[DocumentTemplateType(int templateType)` changes the documenttemplateType 
 
-_Example_: `[DocumentTemplateType("OneNote")]`
+_Example_: `[DocumentTemplateType(4)]` //OneNote
 
-## QuickLaunch
-`[QuickLaunch(bool showinQuickLaunch)` changes the quicklaunch-visibility
+## QuickLaunchOption
+`[QuickLaunchOption(bool displayOnQuickLaunch)` changes the quicklaunch-visibility
 
-`[QuickLaunch(QuickLaunchOptions quickLaunchOption)` changes the quicklaunch-visibility
+`[QuickLaunchOption(QuickLaunchOptions quickLaunchOption)` changes the quicklaunch-visibility
 
-_Examples_: `[QuickLaunch(true)]`,`[QuickLaunch(QuickLaunchOptions.On)]`
+_Examples_: `[QuickLaunchOption(true)]`,`[QuickLaunchOption(QuickLaunchOptions.On)]`
 
 ## TemplateFeatureId
 `[TemplateFeatureId(Guid featureId)` changes the FeatureId
 
 _Example_: `[TemplateFeatureId(Guid.NewId(myFeatureIdString))]`
 
-## Url
-`[Url(string url)]` changes the Url
+## Rating
+`[RatingAttribute(VotingExperience votingExperience)]` sets the rating behaviour
+`[RatingAttribute(int votingExperience)]` sets the rating behaviour
 
-_Example_: `[Url("mysite\vehicle")]`
+_Example_: `[Rating(VotingExperience.Likes)]`
+
+## Versioning
+`[VersioningAttribute(bool enableVersioning=true, bool enableMinorVersioning=false)]` sets the versioning behaviour
+
+_Example_: `[Versioning]` // Enables Versioning
