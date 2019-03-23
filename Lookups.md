@@ -36,7 +36,7 @@ In the example above this will create a LookupField "CustomerCar" as a lookup to
 ## Retrieving values
 On ```KeyValuePair<int,string>``` and ```Dictionary<int,string>``` Lookup-Fields will always store the ```Id``` of the LookupValue in the Key and the ```Title```-Field in the Value.
 
-On a complex Type, Awcesome will store Id and Title to the Properties of the same name if present.
+On a complex Type, AweCsome will store Id and Title to the Properties of the same name if present.
 
 When using the ```LookupId```-Attribute, only the Id of the lookup-field will be stored.
 
