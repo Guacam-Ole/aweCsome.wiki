@@ -14,6 +14,11 @@ The following Attributes change the general behavior:
 ## AddToDefaultView
 `[AddToDefaultView]` if set, this field is added to the default view. No Parameters
 
+## ChangeTypeOnCreation
+`[ChangeTypeOnCreation]` For ***Internal*** fields (marked by `[IgnoreOnCreation]` AweCsome by default does nothing. But if you want to use an internal field that behaves other than the standard you can use this attribute.
+
+For Example if you create a task-List, the `Assigned-To`-Field is already there being a single `PersonField`. If you want to change that to to a `MultiPersonField` you can do this by assigning the correct Attributes and add the `ChangeTypeOnCreation` - Attribute. This will change the behavior of that field on creation.
+
 ## InternalName
 `[InternalName(string internalName)]`changes the internal name
 
@@ -28,6 +33,10 @@ _Example_: `[DisplayName("Passenger Seats")]`
 `[Description(string description)]` changes the description
 
 _Example_: `[Description("How many passengers fit into this vehicle")]`
+
+## Index
+`[Index]` sets this field to be indexed
+
 
 ## Required
 `[Required]` sets this field to be required
@@ -86,7 +95,6 @@ See the [Lookup-Document](Lookups) for these Attributes
 `[ManagedMetadata(TermSetName="MagicalTermset"]` **required** defines the name of the TermSet to be used
 
 `[ManagedMetadata(AllowFillIn=true]` sets the "Allow Fill-In"-Property
-
 
 
 ## Note
