@@ -19,20 +19,10 @@ The following Attributes change the general behavior:
 
 For Example if you create a task-List, the `Assigned-To`-Field is already there being a single `PersonField`. If you want to change that to to a `MultiPersonField` you can do this by assigning the correct Attributes and add the `ChangeTypeOnCreation` - Attribute. This will change the behavior of that field on creation.
 
-## InternalName
-`[InternalName(string internalName)]`changes the internal name
-
-_Example_: `[InternalName("PassengerSeats")]`
-
 ## DisplayName
 `[DisplayName(string displayName)]`changes the displayname
 
 _Example_: `[DisplayName("Passenger Seats")]`
-
-## Description
-`[Description(string description)]` changes the description
-
-_Example_: `[Description("How many passengers fit into this vehicle")]`
 
 ## Index
 `[Index]` sets this field to be indexed
