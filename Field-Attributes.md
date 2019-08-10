@@ -8,6 +8,30 @@ public class Car {
 ...
 }
 ```
+# Ignore Attributes
+Some fields might be readonly or you also could decide to not store the values into SharePoint at all. For that purpouse you can Ignore-Attributes.
+
+## IgnoreOnCreation
+`[IgnoreOnCreation]` if set this field will NOT be created in SharePoint
+
+## IgnoreOnInsert
+`[IgnoreOnInsert]` if set, the field value will NOT be saved
+
+## IgnoreOnUpdate
+`[IgnoreOnUpdate]` if set, updates will NOT be saved
+
+## IgnoreOnSelect
+`[IgnoreOnSelect]` if set, values will NOT be read from SharePoint
+
+## Typical Ignore-Examples
+```C#
+[IgnoreOnCreation, IgnoreOnUpdate]
+public DateTime Created {get;set}
+[IgnoreOnCreation, IgnoreOnInsert]
+public DateTime Modified {get;set;}
+[IgnoreOnCreation, IgnoreOnUpdate, IgnoreOnInsert]
+public int Id {get;set;}
+```
 # Basic Attributes
 The following Attributes change the general behavior:
 
