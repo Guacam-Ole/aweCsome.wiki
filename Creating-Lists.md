@@ -49,7 +49,7 @@ creates s single lookup-field.
 
 ```C#
 [LookupId]
-public int[] ManufacturerId {get;set;}
+public int[] ManufacturerIds {get;set;}
 ```
 creates a multi lookup-field
 
