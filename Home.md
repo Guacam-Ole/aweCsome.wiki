@@ -15,4 +15,5 @@ IAweCsomeTable awecsomeTable = new AweCsomeTable(clientContext);
 ```
 Now you are ready to go to call any function within `awecsomeTable`
 
+You can now start [Creating Lists](Creating-Lists)
 
