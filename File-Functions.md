@@ -26,6 +26,7 @@ Example:
 ```C#
 System.IO.FileStream fileStream=GetStream();
 _aweCsomeTable.AttachFileToItem<Car>(1,"upload.zip",fileStream);
+```
 
 ## Delete Attachment
 `void DeleteFileFromItem<T>(int id, string filename);`
@@ -33,6 +34,7 @@ _aweCsomeTable.AttachFileToItem<Car>(1,"upload.zip",fileStream);
 Example:
 ```C#
 _aweCsomeTable.DeleteFileFromItem<Car>(1,"upload.zip");
+```
 
 ## Add File to Document Library
 `string AttachFileToLibrary<T>(string folder, string filename, Stream filestream, T entity); `
