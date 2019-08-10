@@ -19,6 +19,8 @@ public Dictionary<int,string> Cars {get;set;}
 The first example creates a lookup-field called "Car" that is a lookup to the List "Car"
 The second example created a multilookup-field called "Cars" that is a lookup to the List "Cars"
 
+When using KeyValuePairs or Dictionaries of <int,string> they will contain the Id and the Title of the Lookup-Element when reading. On write, only the Id-Portion is required.
+
 ## Using Attributes
 You can use attributes to fine-tune the behaviour of Lookup-fields and also define other types to act as a lookup:
 ```C#
