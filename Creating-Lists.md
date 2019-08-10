@@ -31,7 +31,7 @@ You will see a newly created CustomList with the Name "`Car`" with the following
 Yes. [Simple as that](https://www.youtube.com/watch?v=0p_1QSUsbsM) :) 
 
 # Creation-Attributes
-You can fine-tune the appearance of lists and fields by [List-Attributes](List-Attributes) and [Field-Attributes](Field-Attributes)
+You can fine-tune the appearance of lists and fields by [General Attributes](General-Attributes), [List Attributes](List-Attributes) and [Field Attributes](Field-Attributes)
 
 # LookUps
 Working with LookUps can be done in different ways (with or without attributes). See the [Lookup-Fields](Lookups) Documents to get the details
