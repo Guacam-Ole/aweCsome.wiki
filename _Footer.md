@@ -1,1 +1,1 @@
-Wiki created for AweCsome - Version: 1.0
+Wiki created for AweCsome - Version: 2.0
