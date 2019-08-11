@@ -71,7 +71,7 @@ int CountItemsByMultipleFieldValues<T>(Dictionary<string, object> conditions, bo
 int CountItemsByQuery<T>(string query);
 ```
 
-# Update
+## Update
 
 ### Update an item
 `void UpdateItem<T>(T entity)`
@@ -83,7 +83,22 @@ car.Manfacturer="Toyota";
 _aweCsomeTable.UpdateItem(car);
 ```
 
-# Delete
+### Like item
+`T Like<T>(int id, int userId)`
+
+Example:
+```C#
+_aweCsomeTable.Like<Car>(1, currentUserId);
+```
+
+### Unlike an item
+`T Unlike<T>(int id, int userId)`
+
+Example:
+```C#
+_aweCsomeTable.Unlike<Car>(1, currentUserId);
+```
+## Delete
 
 ### Delete by Id
 `void DeletItemById<T>(int id);`
@@ -91,4 +106,12 @@ _aweCsomeTable.UpdateItem(car);
 Example:
 ```C#
 _aweCsomeTable.DeleteItemById<Car>(1);
+```
+
+### Empty List
+`void Empty<T>()`
+
+Example:
+```C#
+_aweCsomeTable.Empty();
 ```
