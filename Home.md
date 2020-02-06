@@ -1,6 +1,6 @@
 # Welcome to the AweCsome wiki
 
-Here you will find more details about how to use this framework. Id you need help about the general purpose or how to start, check the Readme.md instead. If you need help about licensing check the LICENSE.md.
+Here you will find more details about how to use this framework. Id you need help about the general purpose or how to start, check the Readme.md instead. 
 
 ## Getting Started
 All you need to get started is to add a reference to the AweCsome-Framework. Please make sure you use the correct variant. Office365, and SharePoint 2013 each need a different NuGet-Package. In addition add a reference to AweCsome.Interfaces.
